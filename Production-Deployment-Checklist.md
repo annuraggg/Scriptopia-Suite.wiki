@@ -1,0 +1,2 @@
+- Pushed Lambda Execution Env Variables to Production
+- Models are in sync with lambda models
